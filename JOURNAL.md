@@ -3,6 +3,7 @@ title: "FM Headset"
 github: "https://github.com/someonelse20/fm-headset"
 description: "A pair of headphones with a built in FM/AM radio and a rechargeable battery."
 created_at: "2027-12-5"
+total_time: "5h"
 ---
 
 # December 5: Drafted schematic
