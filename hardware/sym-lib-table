@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "fm-headset") (type "KiCad") (uri "${KIPRJMOD}/fm-headset.kicad_sym") (options "") (descr ""))
+)
