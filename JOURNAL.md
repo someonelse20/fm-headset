@@ -12,7 +12,7 @@ This first journal will be a lot more dense than most because I did a lot of wor
 
 ## About the project
 
-My friend and I were joking about how pointless a headset that can only listen to the radio would be nowadays. Then I nad the though that I can just make one. It's no niche I love the idea and it will be a great way to learn how to make a radeo. I don't have a specific headset picked out yet, I will try to find an old one nobody needs anymore first. Then I just need a FM receiver, a microcontroller, and a way to power it. I remembered seeing a previous hackclub program, [Static](https://static.hackclub.com/), which has a guide on how to make an FM receiver.
+My friend and I were joking about how pointless a headset that can only listen to the radio would be nowadays. Then I had the though that I can just make one. It's no niche I love the idea and it will be a great way to learn how to make a radeo. I don't have a specific headset picked out yet, I will try to find an old one nobody needs anymore first. Then I just need a FM receiver, a microcontroller, and a way to power it. I remembered seeing a previous hackclub program, [Static](https://static.hackclub.com/), which has a guide on how to make an FM receiver.
 
 ## Schematic
 
