@@ -64,3 +64,11 @@ Strictly speaking, I probably don't need an amplifier and can just connect to th
 
 **Total time spent: 5h**
 
+# December 5: Added AM antenna
+
+There is only a few more parts to add an AM antenna so I did. I added the series capacitor and parallel inductor according to the application note. I couldn't find the ferrite lop AM antenna the documentation called for though. I did find some guides to make one myself but I would need to tune it which I don't have the tools for. For now I will keep the parts on the schematic and will probably just leave the AM antenna unconnected until I can find or make one.
+
+![Antennas circuit](images/antennas-schematic-1.png)
+
+**Total time spent: 1h**
+
