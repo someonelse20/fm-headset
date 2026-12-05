@@ -1,0 +1,65 @@
+---
+title: "FM Headset"
+github: "https://github.com/someonelse20/fm-headset"
+description: "A pair of headphones with a built in FM/AM radio and a rechargeable battery."
+created_at: "2027-12-5"
+---
+
+# December 5: Drafted schematic
+
+This first journal will be a lot more dense than most because I did a lot of work at once last night. I'll try to keep it as detailed as possible.
+
+## About the project
+
+My friend and I were joking about how pointless a headset that can only listen to the radio would be nowadays. Then I nad the though that I can just make one. It's no niche I love the idea and it will be a great way to learn how to make a radeo. I don't have a specific headset picked out yet, I will try to find an old one nobody needs anymore first. Then I just need a FM receiver, a microcontroller, and a way to power it. I remembered seeing a previous hackclub program, [Static](https://static.hackclub.com/), which has a guide on how to make an FM receiver.
+
+## Schematic
+
+Again, I did almost all of the schematic at once so I will split it up into a bunch of different parts.
+
+### USB-C
+
+The MCU I'm using doesn't support USB data and I don't really need it anyways so I'm only using it for power.
+
+![USB-C circuit](images/usb-schematic-1.png)
+
+### Battery charger
+
+The headset needs a battery so I decided to go the full distance and have a rechargeable 18650 because I have a few lying around. For the charger IC first considered something like the MCP73811T because it's cheaper but decided on the BQ21040DBV because I have used it successfully before, has the same package, and has more features. I hooked it up according to the datasheet. The datasheet calls for a thermistor next to the battery, but I plan on having the circuitry on one side of the headphones, and the battery on the other. I will probably end up hooking up a thermistor to external wires and running it along the battery.
+
+![Battery charger circuit](images/bat-charger-schematic-1.png)
+
+### Buck-boost regulator
+
+For the regulator I chose to use a buck-boost one so it can still run at 3.3v when the battery is low at 3.0v. I went to TI's webench power designer and found a circuit for the TPS63000 which is in stock at digikey and has a kicad symbol with plenty of input voltage range. I hooked it up according to webench's design.
+
+![Regulator circuit](images/reg-schematic-1.png)
+
+### Microcontroller
+
+For the microcontroller I asked my ai what I should do and it recommended the STM32F030F4P6. I checked it out and it has a footprint that is easy to solder and is very cheap. I really don't need much compute so a lower end mcu like this is fine. I opened up stm32cubemx and made a pinout. It's not complete yet but I have I2C as a bare minimum to control the FM receiver. I also added an ADC channel to measure the battery voltage.
+
+![STM32CubeMX pinout](images/mcu-pinout-1.png)
+
+I labeled the pins I need so far and added the decoupling cap, oscillator, and voltage dividor to keep the ADC under 3.3v.
+
+![MCU circuit](images/mcu-schematic-1.png)
+
+### FM receiver
+
+The hackclub static guide I used for reference used the RDA5807 module. I couldn't find the individual IC anywhere, I could only find modules for it. I started designing around it and even made a custom symbol.
+
+![RDA5807 symbol](images/RDA5807-symbol-1.png)
+
+I didn't like that I couldn't find the IC and started looking for a replacement. I found the Si4730-D60-GU on digikey and it was pretty much the only chip that would work that was still in stock for a resonable price. I originally started designing with the SI4704-D60-GU but swiched over to the Si4730-D60-GU because kicad has a symbol for it and it has more features. With the new chip I could also seek channels and receive AM as well as FM. It also support digital audio out but I don't need that so I left those pins unconnected. Currently the AM pins are also unconnected but after looking at the application notes it's only three extra components so I will add that in later because I can and why not. For the FM anetnna I'm using a 3.5mm jack like the static guide.
+
+![FM receiver circuit](images/fm-receiver-schematic-1.png)
+
+### Amplifier
+
+Strictly speaking, I probably don't need an amplifier and can just connect to the headphones' audio input but I though it would be more interesting to entierly replacement the electronics. Like the FM receiver, the amplifier used in the static guide is also discontinued and I had to find a replacement. From what I could find most amplifier ICs are designed to work with 5v and there arent too many I could find for 3.3v. I did find the LM4811 which looks like it could work but I was a bit concerned that it wouldn't have enough output power. After doing a little more reasearch I think it should be enough because I'm only using it for headphones, not a large speaker. The LM4811 has digital volume control but it looks very complicated to control and program for as it needs a clock signal with pulses to increase and decrease the volume one step at a time. So I went back to the static schematic for refrence to control the volume but I was confused about the potentiometer until I learned about dual/sterio potentiometers. I left a note so I wouldn't be confused looking back at the schematic. I will still probably hook up the digital volume control just in case though.
+
+![Amplifier circuit](images/amp-schematic-1.png)
+
+**Total time spent: 5h**
+
