@@ -4655,6 +4655,12 @@
 		(uuid "6e250a87-6952-48cf-a5ea-23841525262a")
 	)
 	(junction
+		(at 54.61 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "77e6dbb2-caf6-4eee-b8e4-18a6a3b3164f")
+	)
+	(junction
 		(at 106.68 85.09)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5795,6 +5801,16 @@
 			(type default)
 		)
 		(uuid "962f7baf-1fec-4bab-ba03-cf1e8a20ee05")
+	)
+	(wire
+		(pts
+			(xy 54.61 83.82) (xy 54.61 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9949c820-cbf6-4b8f-adbd-c3add963a5f1")
 	)
 	(wire
 		(pts
@@ -7012,7 +7028,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "27pF"
 			(at 55.626 178.054 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7664,7 +7680,7 @@
 				)
 			)
 		)
-		(property "Value" "Crystal"
+		(property "Value" "8Mhz"
 			(at 48.26 165.1 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8565,7 +8581,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "27pF"
 			(at 42.926 178.054 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11500,6 +11516,83 @@
 			(project "fm-headset"
 				(path "/0909ce0f-3a32-4155-b1ca-2491b17b9479"
 					(reference "#PWR037")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 54.61 83.82 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8e96303d-9573-417b-bf5e-0cc39339e271")
+		(property "Reference" "#PWR045"
+			(at 54.61 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 54.61 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 54.61 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 54.61 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 54.61 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "44b6bdfc-ac10-460d-8c74-65aee2efa34f")
+		)
+		(instances
+			(project "fm-headset"
+				(path "/0909ce0f-3a32-4155-b1ca-2491b17b9479"
+					(reference "#PWR045")
 					(unit 1)
 				)
 			)
