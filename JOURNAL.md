@@ -72,3 +72,11 @@ There is only a few more parts to add an AM antenna so I did. I added the series
 
 **Total time spent: 1h**
 
+# December 9: Wrote FM chip driver
+
+I couldn't find an extra headset I could use so I had the idea to take a pair of headphones that don't have speakers or aything and add them in myself. I haven't found or bought one yet so in the meantime I wrote the driver for the FM receiver. I couldn't find someone else's driver that I could use easily so I decided to write my own. The datasheet pointed to an application note for how to program it. I have written drivers before so it wasn't all new to me. To simplify things I didn't include functions to change the settings as all I need is basic FM receiving. I also made it so the actual hardware functions are defined externally so it could be used for other platorms other than STM32.
+
+![Programming guide](images/fm-prog-datasheet-1.png)
+
+**Total time spent: 2h**
+
