@@ -5211,9 +5211,9 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "May need to swich R and L busses based on PCB layout"
+	(text "May need to swich R and L busses\nbased on PCB layout"
 		(exclude_from_sim no)
-		(at 262.382 112.268 0)
+		(at 256.286 113.03 0)
 		(effects
 			(font
 				(size 1.27 1.27)

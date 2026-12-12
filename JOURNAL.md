@@ -38,7 +38,7 @@ For the regulator I chose to use a buck-boost one so it can still run at 3.3v wh
 
 ### Microcontroller
 
-For the microcontroller I asked my ai what I should do and it recommended the STM32F030F4P6. I checked it out and it has a footprint that is easy to solder and is very cheap. I really don't need much compute so a lower end mcu like this is fine. I opened up stm32cubemx and made a pinout. It's not complete yet but I have I2C as a bare minimum to control the FM receiver. I also added an ADC channel to measure the battery voltage.
+For the microcontroller I asked my ai what I should do and it recommended the STM32F030F4P6. I checked it out and it has a footprint that is easy to solder and is very cheap. I really don't need much compute so a lower end MCU like this is fine. I opened up stm32cubemx and made a pinout. It's not complete yet but I have I2C as a bare minimum to control the FM receiver. I also added an ADC channel to measure the battery voltage.
 
 ![STM32CubeMX pinout](images/mcu-pinout-1.png)
 
@@ -52,13 +52,13 @@ The hackclub static guide I used for reference used the RDA5807 module. I couldn
 
 ![RDA5807 symbol](images/RDA5807-symbol-1.png)
 
-I didn't like that I couldn't find the IC and started looking for a replacement. I found the Si4730-D60-GU on digikey and it was pretty much the only chip that would work that was still in stock for a resonable price. I originally started designing with the SI4704-D60-GU but swiched over to the Si4730-D60-GU because kicad has a symbol for it and it has more features. With the new chip I could also seek channels and receive AM as well as FM. It also support digital audio out but I don't need that so I left those pins unconnected. Currently the AM pins are also unconnected but after looking at the application notes it's only three extra components so I will add that in later because I can and why not. For the FM anetnna I'm using a 3.5mm jack like the static guide.
+I didn't like that I couldn't find the IC and started looking for a replacement. I found the Si4730-D60-GU on digikey and it was pretty much the only chip that would work that was still in stock for a reasonable price. I originally started designing with the SI4704-D60-GU but swiched over to the Si4730-D60-GU because kicad has a symbol for it and it has more features. With the new chip I could also seek channels and receive AM as well as FM. It also support digital audio out but I don't need that so I left those pins unconnected. Currently the AM pins are also unconnected but after looking at the application notes it's only three extra components so I will add that in later because I can and why not. For the FM anetnna I'm using a 3.5mm jack like the static guide.
 
 ![FM receiver circuit](images/fm-receiver-schematic-1.png)
 
 ### Amplifier
 
-Strictly speaking, I probably don't need an amplifier and can just connect to the headphones' audio input but I though it would be more interesting to entierly replace the electronics. Like the FM receiver, the amplifier used in the static guide is also discontinued and I had to find a replacement. From what I could find most amplifier ICs are designed to work with 5v and there arent too many I could find for 3.3v. I did find the LM4811 which looks like it could work but I was a bit concerned that it wouldn't have enough output power. After doing a little more reasearch I think it should be enough because I'm only using it for headphones, not a large speaker. The LM4811 has digital volume control but it looks very complicated to control and program for as it needs a clock signal with pulses to increase and decrease the volume one step at a time. So I went back to the static schematic for refrence to control the volume but I was confused about the potentiometer until I learned about dual/sterio potentiometers. I left a note so I wouldn't be confused looking back at the schematic. I will still probably hook up the digital volume control just in case though.
+Strictly speaking, I probably don't need an amplifier and can just connect to the headphones' audio input but I though it would be more interesting to entirely replace the electronics. Like the FM receiver, the amplifier used in the static guide is also discontinued and I had to find a replacement. From what I could find most amplifier ICs are designed to work with 5v and there aren't too many I could find for 3.3v. I did find the LM4811 which looks like it could work but I was a bit concerned that it wouldn't have enough output power. After doing a little more research I think it should be enough because I'm only using it for headphones, not a large speaker. The LM4811 has digital volume control but it looks very complicated to control and program for as it needs a clock signal with pulses to increase and decrease the volume one step at a time. So I went back to the static schematic for reference to control the volume but I was confused about the potentiometer until I learned about dual/stereo potentiometers. I left a note so I wouldn't be confused looking back at the schematic. I will still probably hook up the digital volume control just in case though.
 
 ![Amplifier circuit](images/amp-schematic-1.png)
 
@@ -74,9 +74,21 @@ There is only a few more parts to add an AM antenna so I did. I added the series
 
 # December 9: Wrote FM chip driver
 
-I couldn't find an extra headset I could use so I had the idea to take a pair of headphones that don't have speakers or aything and add them in myself. I haven't found or bought one yet so in the meantime I wrote the driver for the FM receiver. I couldn't find someone else's driver that I could use easily so I decided to write my own. The datasheet pointed to an application note for how to program it. I have written drivers before so it wasn't all new to me. To simplify things I didn't include functions to change the settings as all I need is basic FM receiving. I also made it so the actual hardware functions are defined externally so it could be used for other platorms other than STM32.
+I couldn't find an extra headset I could use so I had the idea to take a pair of headphones that don't have speakers or anything and add them in myself. I haven't found or bought one yet so in the meantime I wrote the driver for the FM receiver. I couldn't find someone else's driver that I could use easily so I decided to write my own. The datasheet pointed to an application note for how to program it. I have written drivers before so it wasn't all new to me. To simplify things I didn't include functions to change the settings as all I need is basic FM receiving. I also made it so the actual hardware functions are defined externally so it could be used for other platforms other than STM32.
 
 ![Programming guide](images/fm-prog-datasheet-1.png)
 
 **Total time spent: 2h**
+
+# December 12: Designed PCB layout
+
+I still haven't found a pair of headphones to use and I got tired of waiting and just started designing the PCB anyway making it as small as I could. I started by finishing up the schematic by adding buttons to change the frequency. I decided to not include pull down resistors as the STM32 can do that without external components.
+
+![Button circuit](images/btn-schematic-1.png)
+
+I then added footprints for everything. Kicad doesn't have a footprint for the 3.5mm audio jack so I downloaded one from digikey. I went back and fourth on weather I should mount the volume potentiometer directly on the board or externally on wires. Since the audio would be running through the potentiometer, the shorter the connection the better. But if I mounted the potentiometer on the board they would be in an awkward position to change the volume. I decided to keep my original design and mount the potentiometer externally with a few short wires. I put all the footprints into the PCB editor and started designing the layout. I decided to just go for it and I did the whole layout at a time. I put the FM receiver and the amplifier at the top of the board and the power and MCU at the bottom. I think I'll try to have separate ground planes to help get a clean ground. I noticed that once I did the layout, the headers for the left speaker was on the right of the PCB and the one for the right was on the left. I left a note in the schematic and I will probably switch this around to avoid confusion. I also made sure to place the charging LED close to the USB port so that it could be seen when the housing is on. I also noticed that the USB port is different because I used the power only port in the schematic. If I can't find a part with this footprint, I'll switch it over. I think I'll also remove the MCU's oscillator because it's not needed.
+
+![Initial PCB layout](images/pcb-layout-1.png)
+
+**Total time spent: 3h**
 
