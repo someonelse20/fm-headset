@@ -1088,27 +1088,29 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 10.16 6.35 0)
+			(property "Reference" "J2"
+				(at 1.524 -8.382 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify right)
 				)
 			)
 			(property "Value" "AudioPlug2"
-				(at 10.16 -6.35 0)
+				(at 5.334 -5.842 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify right)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "fm-headset:KYCON_STX-3000"
 				(at 8.89 -1.27 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1229,7 +1231,7 @@
 							)
 						)
 					)
-					(number "S"
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1247,7 +1249,7 @@
 							)
 						)
 					)
-					(number "T"
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4493,6 +4495,170 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Switch:SW_Push"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 1.27 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "SW_Push"
+				(at 0 -1.524 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Push button switch, generic, two pins"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "switch normally-open pushbutton push-button"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SW_Push_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.27) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+3.3V"
 			(power global)
 			(pin_numbers
@@ -5125,6 +5291,16 @@
 	)
 	(wire
 		(pts
+			(xy 21.59 125.73) (xy 21.59 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "043ae598-1a50-4283-93cf-4f40ed2a40ed")
+	)
+	(wire
+		(pts
 			(xy 99.06 120.65) (xy 99.06 121.92)
 		)
 		(stroke
@@ -5142,6 +5318,16 @@
 			(type default)
 		)
 		(uuid "07381ef3-0b39-42f1-ac0a-6c8d376753a6")
+	)
+	(wire
+		(pts
+			(xy 100.33 171.45) (xy 110.49 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08f03118-d4c4-4408-8007-9ad410b48b12")
 	)
 	(wire
 		(pts
@@ -5295,6 +5481,16 @@
 	)
 	(wire
 		(pts
+			(xy 21.59 116.84) (xy 25.4 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1eb37bfc-7505-47c6-94f1-ea145cc288ab")
+	)
+	(wire
+		(pts
 			(xy 163.83 114.3) (xy 163.83 115.57)
 		)
 		(stroke
@@ -5302,6 +5498,16 @@
 			(type default)
 		)
 		(uuid "20e4cb08-ef47-474e-a732-860223747de5")
+	)
+	(wire
+		(pts
+			(xy 100.33 151.13) (xy 110.49 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20ef828a-63db-49e2-b3b6-6450a085bc1e")
 	)
 	(wire
 		(pts
@@ -5322,6 +5528,16 @@
 			(type default)
 		)
 		(uuid "26a3cd13-3a7b-4356-9073-89f68bd86278")
+	)
+	(wire
+		(pts
+			(xy 35.56 116.84) (xy 45.72 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29516bd6-02bb-4875-944d-d3917a2b8b5d")
 	)
 	(wire
 		(pts
@@ -5382,16 +5598,6 @@
 			(type default)
 		)
 		(uuid "2efc143a-d0b0-4359-b9c9-856cf3e1de72")
-	)
-	(wire
-		(pts
-			(xy 100.33 168.91) (xy 109.22 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2f10195e-b723-47fa-aa01-b54b9ed3eb5f")
 	)
 	(wire
 		(pts
@@ -5575,16 +5781,6 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 173.99) (xy 109.22 173.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "48240476-2e5d-40f0-812f-9a0d18c50a7e")
-	)
-	(wire
-		(pts
 			(xy 82.55 87.63) (xy 87.63 87.63)
 		)
 		(stroke
@@ -5705,6 +5901,16 @@
 	)
 	(wire
 		(pts
+			(xy 21.59 127) (xy 25.4 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "529616a5-7346-4088-952a-2f24155a0c6b")
+	)
+	(wire
+		(pts
 			(xy 252.73 120.65) (xy 248.92 120.65)
 		)
 		(stroke
@@ -5732,6 +5938,16 @@
 			(type default)
 		)
 		(uuid "5928dbb5-e8d0-4924-9ed3-badda736847e")
+	)
+	(wire
+		(pts
+			(xy 100.33 168.91) (xy 110.49 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "592df51a-f70d-4587-be37-20c8989d535f")
 	)
 	(wire
 		(pts
@@ -5772,6 +5988,16 @@
 			(type default)
 		)
 		(uuid "5c0375dd-ed5b-42c8-a08b-623e3166d326")
+	)
+	(wire
+		(pts
+			(xy 100.33 153.67) (xy 110.49 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c9475fe-8cfd-4e56-9836-d8b21586eb12")
 	)
 	(wire
 		(pts
@@ -6185,6 +6411,16 @@
 	)
 	(wire
 		(pts
+			(xy 21.59 115.57) (xy 21.59 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95af5404-b7d6-42a0-96be-fdad025678ec")
+	)
+	(wire
+		(pts
 			(xy 54.61 170.18) (xy 63.5 170.18)
 		)
 		(stroke
@@ -6255,7 +6491,7 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 148.59) (xy 109.22 148.59)
+			(xy 100.33 148.59) (xy 110.49 148.59)
 		)
 		(stroke
 			(width 0)
@@ -6355,16 +6591,6 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 171.45) (xy 109.22 171.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a9991b09-9701-4b32-a074-0b89ad53ab36")
-	)
-	(wire
-		(pts
 			(xy 33.02 170.18) (xy 41.91 170.18)
 		)
 		(stroke
@@ -6405,7 +6631,7 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 166.37) (xy 109.22 166.37)
+			(xy 100.33 166.37) (xy 110.49 166.37)
 		)
 		(stroke
 			(width 0)
@@ -6625,6 +6851,16 @@
 	)
 	(wire
 		(pts
+			(xy 35.56 127) (xy 45.72 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf28f8f7-69f2-4ec6-a3e7-a977b74a160f")
+	)
+	(wire
+		(pts
 			(xy 229.87 135.89) (xy 228.6 135.89)
 		)
 		(stroke
@@ -6672,6 +6908,16 @@
 			(type default)
 		)
 		(uuid "d69397f0-d0e4-4bea-b7e4-54cab2271c25")
+	)
+	(wire
+		(pts
+			(xy 100.33 173.99) (xy 110.49 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d74af73b-3bb5-475e-847b-930c08ef1072")
 	)
 	(wire
 		(pts
@@ -6944,7 +7190,7 @@
 		(uuid "0f5c9bd2-a523-4d25-b65d-947b00bb4087")
 	)
 	(label "SWDIO"
-		(at 109.22 171.45 180)
+		(at 110.49 171.45 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6984,7 +7230,7 @@
 		(uuid "1a95271b-6e69-4add-a6c0-57ed6282f329")
 	)
 	(label "SDA"
-		(at 109.22 168.91 180)
+		(at 110.49 168.91 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7012,6 +7258,16 @@
 			(justify left bottom)
 		)
 		(uuid "3136ca35-3bb9-4be4-88ea-0b33396bcf6c")
+	)
+	(label "CH_BTN_1"
+		(at 110.49 151.13 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3aae7bf6-ccff-4fd5-8f23-8c6964853be4")
 	)
 	(label "R_AMP"
 		(at 247.65 125.73 180)
@@ -7073,6 +7329,16 @@
 		)
 		(uuid "4ebc5759-a7a0-433a-a63d-9bc7bffc3c5a")
 	)
+	(label "CH_BTN_1"
+		(at 45.72 116.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5cfe059b-a0d8-4b62-92fd-68e621706e9a")
+	)
 	(label "RCC_IN"
 		(at 64.77 156.21 0)
 		(effects
@@ -7094,7 +7360,7 @@
 		(uuid "67db4ee3-aee4-41c6-9d03-c5e534b3a74d")
 	)
 	(label "SCL"
-		(at 109.22 166.37 180)
+		(at 110.49 166.37 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7102,6 +7368,16 @@
 			(justify right bottom)
 		)
 		(uuid "696acdc6-4880-43b5-8807-34034c44721e")
+	)
+	(label "CH_BTN_2"
+		(at 110.49 153.67 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "78b2455a-ff5f-4501-86e9-43065e26e297")
 	)
 	(label "AM_IN"
 		(at 234.95 41.91 0)
@@ -7112,6 +7388,16 @@
 			(justify left bottom)
 		)
 		(uuid "8548f7f5-d48a-4784-838c-7a8a6be8bb3a")
+	)
+	(label "CH_BTN_2"
+		(at 45.72 127 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "91b1b631-baa1-41a8-97e0-1a4e231fc1c4")
 	)
 	(label "RCC_IN"
 		(at 33.02 170.18 0)
@@ -7174,7 +7460,7 @@
 		(uuid "e5b2d3a3-a5af-42ab-a6bc-3a42233cc20d")
 	)
 	(label "AMP_EN"
-		(at 109.22 148.59 180)
+		(at 110.49 148.59 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7184,7 +7470,7 @@
 		(uuid "f45eb90f-d0e6-4e91-9a1f-61b972d58f88")
 	)
 	(label "SWCLK"
-		(at 109.22 173.99 180)
+		(at 110.49 173.99 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8191,7 +8477,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Crystal:Crystal_SMD_5032-2Pin_5.0x3.2mm"
 			(at 48.26 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -8509,7 +8795,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_0805_2012Metric"
 			(at 111.76 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -8899,7 +9185,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Wire:SolderWire-1sqmm_1x03_P5.4mm_D1.4mm_OD2.7mm"
 			(at 163.83 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -9488,7 +9774,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Wire:SolderWire-1sqmm_1x03_P5.4mm_D1.4mm_OD2.7mm"
 			(at 163.83 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -10896,7 +11182,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Wire:SolderWire-2sqmm_1x02_P7.8mm_D2mm_OD3.9mm"
 			(at 97.79 89.916 90)
 			(hide yes)
 			(show_name no)
@@ -11010,7 +11296,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "fm-headset:KYCON_STX-3000"
 			(at 257.81 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -11043,10 +11329,10 @@
 				)
 			)
 		)
-		(pin "S"
+		(pin "1"
 			(uuid "4f6e0ea3-30ef-455a-839c-1b439c72bacf")
 		)
-		(pin "T"
+		(pin "3"
 			(uuid "a20be815-e8b3-415c-bff4-c6f8950806f5")
 		)
 		(instances
@@ -11628,6 +11914,86 @@
 			(project "fm-headset"
 				(path "/0909ce0f-3a32-4155-b1ca-2491b17b9479"
 					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 30.48 116.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8a122cda-bf1d-4bf2-89b7-dc3ec5f7a5ed")
+		(property "Reference" "SW1"
+			(at 30.48 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 30.48 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_Wire:SolderWire-1sqmm_1x02_P5.4mm_D1.4mm_OD2.7mm"
+			(at 30.48 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 30.48 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 30.48 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0f635707-0c61-4a3b-a8f9-a798cf0f5713")
+		)
+		(pin "1"
+			(uuid "c9bd4676-1f6e-47ab-b657-79552167c695")
+		)
+		(instances
+			(project "fm-headset"
+				(path "/0909ce0f-3a32-4155-b1ca-2491b17b9479"
+					(reference "SW1")
 					(unit 1)
 				)
 			)
@@ -12337,6 +12703,83 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
+		(at 21.59 115.57 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9a637d9d-8ffe-493a-b4ea-79956c885a00")
+		(property "Reference" "#PWR046"
+			(at 21.59 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 21.59 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 21.59 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 21.59 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 21.59 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d07c1024-7620-48d0-a38f-cf0c71bf7f47")
+		)
+		(instances
+			(project "fm-headset"
+				(path "/0909ce0f-3a32-4155-b1ca-2491b17b9479"
+					(reference "#PWR046")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
 		(at 88.9 135.89 0)
 		(unit 1)
 		(body_style 1)
@@ -12540,7 +12983,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Wire:SolderWire-1sqmm_1x02_P5.4mm_D1.4mm_OD2.7mm"
 			(at 257.81 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -12621,7 +13064,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Wire:SolderWire-2sqmm_1x02_P7.8mm_D2mm_OD3.9mm"
 			(at 265.43 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -12938,7 +13381,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Wire:SolderWire-1sqmm_1x02_P5.4mm_D1.4mm_OD2.7mm"
 			(at 257.81 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -13420,7 +13863,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-923"
 			(at 254 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -14219,6 +14662,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 30.48 127 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e3d3d3ac-fbd5-4a4f-aec4-695d9419ec95")
+		(property "Reference" "SW2"
+			(at 30.48 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 30.48 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_Wire:SolderWire-1sqmm_1x02_P5.4mm_D1.4mm_OD2.7mm"
+			(at 30.48 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 30.48 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 30.48 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "bf82b01a-cd04-4c54-aee1-603e292bc592")
+		)
+		(pin "1"
+			(uuid "978bbf25-0666-4e51-97e6-104875aeab2f")
+		)
+		(instances
+			(project "fm-headset"
+				(path "/0909ce0f-3a32-4155-b1ca-2491b17b9479"
+					(reference "SW2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 246.38 41.91 270)
 		(unit 1)
@@ -14528,6 +15051,83 @@
 			(project "fm-headset"
 				(path "/0909ce0f-3a32-4155-b1ca-2491b17b9479"
 					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 21.59 125.73 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f26dd7a8-79c5-4447-9367-c4a98014a095")
+		(property "Reference" "#PWR047"
+			(at 21.59 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 21.59 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 21.59 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 21.59 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 21.59 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5aeee0b2-e018-4812-b66f-f39a3c99ae3b")
+		)
+		(instances
+			(project "fm-headset"
+				(path "/0909ce0f-3a32-4155-b1ca-2491b17b9479"
+					(reference "#PWR047")
 					(unit 1)
 				)
 			)
@@ -14880,7 +15480,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
 			(at 240.03 78.74 0)
 			(hide yes)
 			(show_name no)
