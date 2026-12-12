@@ -1260,6 +1260,164 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector_Generic:Conn_01x02"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x02"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x02_1_1"
+				(rectangle
+					(start -1.27 1.27)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:Antenna_Loop"
 			(pin_numbers
 				(hide yes)
@@ -5053,6 +5211,16 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "May need to swich R and L busses based on PCB layout"
+		(exclude_from_sim no)
+		(at 262.382 112.268 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "11ba31fa-1316-4064-9f89-27dd807d6151")
+	)
 	(text "RV1 and RV2 are placeholders\nfor a sterio potentiometer"
 		(exclude_from_sim no)
 		(at 161.798 107.95 0)
@@ -5431,16 +5599,6 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 114.3) (xy 163.83 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1862e477-b3f5-4374-a98b-2fb5cd4875a7")
-	)
-	(wire
-		(pts
 			(xy 146.05 43.18) (xy 146.05 41.91)
 		)
 		(stroke
@@ -5488,16 +5646,6 @@
 			(type default)
 		)
 		(uuid "1eb37bfc-7505-47c6-94f1-ea145cc288ab")
-	)
-	(wire
-		(pts
-			(xy 163.83 114.3) (xy 163.83 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "20e4cb08-ef47-474e-a732-860223747de5")
 	)
 	(wire
 		(pts
@@ -5728,6 +5876,16 @@
 			(type default)
 		)
 		(uuid "3f62b3ef-0bea-448f-a4cf-7b7778c201fa")
+	)
+	(wire
+		(pts
+			(xy 163.83 114.3) (xy 163.83 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ff8fac9-a2c1-4f49-b653-732e30c4e7f6")
 	)
 	(wire
 		(pts
@@ -7081,6 +7239,16 @@
 	)
 	(wire
 		(pts
+			(xy 157.48 114.3) (xy 163.83 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f22cbc69-b2d8-4fc6-b840-8ddde2c0fb86")
+	)
+	(wire
+		(pts
 			(xy 175.26 48.26) (xy 182.88 48.26)
 		)
 		(stroke
@@ -7319,7 +7487,7 @@
 		)
 		(uuid "49469cfe-879d-4f3d-b364-fa3d7a445900")
 	)
-	(label "F_OUT"
+	(label "L_OUT"
 		(at 222.25 48.26 180)
 		(effects
 			(font
@@ -8397,7 +8565,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_Elec_6.3x5.8"
 			(at 229.87 126.6952 0)
 			(hide yes)
 			(show_name no)
@@ -10755,6 +10923,88 @@
 			(project "fm-headset"
 				(path "/0909ce0f-3a32-4155-b1ca-2491b17b9479"
 					(reference "#PWR030")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 115.57 171.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "53db5148-d7ca-41e2-974a-b0cc9e13aae0")
+		(property "Reference" "J3"
+			(at 118.11 171.4499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x02"
+			(at 118.11 173.9899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+			(at 115.57 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 115.57 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 115.57 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5181aed5-6776-4259-87df-0b1c0159cd8b")
+		)
+		(pin "2"
+			(uuid "b85c525f-20ef-4480-8e67-104aada2878d")
+		)
+		(instances
+			(project "fm-headset"
+				(path "/0909ce0f-3a32-4155-b1ca-2491b17b9479"
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -15322,7 +15572,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_Elec_6.3x5.8"
 			(at 229.87 131.7752 0)
 			(hide yes)
 			(show_name no)
