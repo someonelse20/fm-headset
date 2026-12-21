@@ -92,7 +92,7 @@ I then added footprints for everything. Kicad doesn't have a footprint for the 3
 
 **Total time spent: 3h**
 
-# Started CAD
+# December 21: Started CAD
 
 While I was at wallmart I picked up a pair of cheap headphones.
 
