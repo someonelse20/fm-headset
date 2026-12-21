@@ -92,3 +92,25 @@ I then added footprints for everything. Kicad doesn't have a footprint for the 3
 
 **Total time spent: 3h**
 
+# Started CAD
+
+While I was at wallmart I picked up a pair of cheap headphones.
+
+![Headphones Unboxed](images/headset_unbox.jpg)
+
+I took them all apart to see how it works. There wasn't a circuit board in them, only a direct soldered connection from the speakers to the cable which I desoldered.
+
+![Headphones disassembled](images/headset_disassembled.jpg)
+
+I then took my calipers and modeled the cup on them. I probably didn't need to do this as I will need to make my own to fit the circuit but it was good to get a reference anyways.
+
+![Stock cup model](images/stock-cup-model-1.png)
+
+Next I designed the mating part between the cup and the upper frame. This I did need for my design and took a bit to get right. It is very small and needs a lot of specific features for it to mate correctly. I 3d prined about a dozen prototypes before I got it right but it fits pretty good now.
+
+![Upper hinge model](images/upper-hinge-model-1.png)
+
+![Upper hinge prototype](images/upper-hinge-prototype-1.jpg)
+
+**Total time spent: 4h**
+
