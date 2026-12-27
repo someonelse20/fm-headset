@@ -186,3 +186,11 @@ I also reorganized the schematic so it would all fit on the page.
 
 **Total time spent: 3h**
 
+# December 27: Added wiring holes to model
+
+While working on the pcb I remembered that I forgot to add wiring holes to the model. This didn't take me long as it's just two holes.
+
+![Wiring holes](images/shell-model-4.png)
+
+**Total time spent: 0.5h**
+
