@@ -170,3 +170,19 @@ For the controls I decided to use two large-ish buttons I have laying around and
 
 **Total time spent: 1h**
 
+# December 27: Added 7 segment circuit
+
+When I went to add the circuit to drive the 7 segment display I imedietly ran into the problem of how to drive it. The MCU was pretty much out of GPIOs so I couldn't drive it from that. I remembered that along with the display I must of had a chip to drive it, which I found and was a SN74HC59N. I looked up the datasheet and was very confused on what exactly it was and how to drive it. It also was in a large package that would have taken up a lot of space. I then looked into an I/O expander IC. In the middle of this I still wasn't sure how I would actually drive it until I learned that it was multiplexed and I would need to flash each digit in a sequence. I also considered using a larger expander IC or even a separate MCU. I eventually settled on using a single I/O expander and using what GPIOs I had left. I also removed the digital volume controls and crystal oscillator to free up some more GPIOs and wired up the radio module's reset pin to the mcu. I then added the power switch into the schematic.
+
+![Display circuit](images/display-schematic-1.png)
+
+I put all the footprints into the PCB layout and since it was just resistors and an IC it didn't take too long.
+
+![Display PCB layout](images/display-layout-1.png)
+
+I also reorganized the schematic so it would all fit on the page.
+
+![Reorganized schematic](images/full-schematic-1.png)
+
+**Total time spent: 3h**
+
