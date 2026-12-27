@@ -114,3 +114,27 @@ Next I designed the mating part between the cup and the upper frame. This I did 
 
 **Total time spent: 4h**
 
+# December 27: Designed shell
+
+Once I got a hinge design that worked, I started to design the shell to house the electronics. I already modeled the shell that the headphones came with so I used that as a base. I made it more of an egg shape rather than a circle so it can fit an 18650 battery to power it. I added standoffs so the speakers can be screwed to it. I printed it and it fit the speakers but I didn't like the gap it had that the speaker didn't cover.
+
+![Shell prototype 1](images/shell-prototype-1.jpg)
+
+For the next design I added a face to cover what the speaker didn't. This made it tricky to print with supports and hard to fit the battery.
+
+![Shell prototype 2](images/shell-prototype-2.jpg)
+
+To fix the problems of the previous design I made the cover a separate part and added a mounting hole. I also added the hinge on to start testing that as well. The mounting hole made the shell a bit shorter and it made it so the battery still wouldn't fit. The edges of the cover also sagged without support.
+
+![Shell prototype 3](images/shell-prototype-3.jpg)
+
+I made the whole shell a bit longer and added supporting columns for the cover. I was able to mount this nicely to the frame and it moved well exept that the hinge was on backwards and the speaker was facing the wrong way.
+
+![Shell prototype 4](images/shell-prototype-4.jpg)
+
+I flipped the hinge around in the model but I stopped there for now as I want to add in button and potentiometer mounts to the model.
+
+![Shell model](images/shell-model-1.png)
+
+**Total time spent: 3h**
+
