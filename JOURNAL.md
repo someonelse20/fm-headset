@@ -146,3 +146,27 @@ I went back and redesigned the pcb layout to fit the shell I modeled. To make su
 
 **Total time spent: 1h**
 
+# December 27: Got PCB to mount with shell
+
+I exported the new pcb layout and put it into the cad file but I quickly found out it wouldn't fit.
+
+![Shell interference](images/shell-model-2.png)
+
+So I went into kicad and clipped the offending edges and got it to fit.
+
+![Clipped layout](images/pcb-3d-1.png)
+
+![PCB fitting into shell](images/shell-model-3.png)
+
+Next I created holes for the antenna 3.5mm jack and the USB port.
+
+![Antenna jack port](images/ant-jack-model-1.png)
+
+![USB port](images/usb-model-1.png)
+
+For the controls I decided to use two large-ish buttons I have laying around and a power switch. I also decided to add a 4 digit 7 segment display to show the current radio station. I found a display I already have and I'll add the electronics for it next.
+
+![Interface](images/interface-model-1.png)
+
+**Total time spent: 1h**
+
