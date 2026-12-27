@@ -138,3 +138,11 @@ I flipped the hinge around in the model but I stopped there for now as I want to
 
 **Total time spent: 3h**
 
+# December 27: Redesigned PCB layout
+
+I went back and redesigned the pcb layout to fit the shell I modeled. To make sure it fit I started by sketching out a circle that would fit in the shell. Then I made an octogon inside the circle so I would have straight edges to place pin headers on. I then placed the external connections, rotating some 45 degrees as needed. I then moved the sections from the old layout to the new. I actually have a little more room with the new layout so I tried my best to create more space between the analog audio and digital circuits. I also changed the footprint of the AM antenna headers from 2mm to 1mm so it could fit better. I also moved the crystal for the mcu so it could fit better as well.
+
+![New PCB layout](images/pcb-layout-2.png)
+
+**Total time spent: 1h**
+
