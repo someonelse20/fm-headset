@@ -1659,7 +1659,7 @@
 			(uuid "a13d18c9-a15e-4d61-aa95-bde5e9771f0b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_HRO_TYPE-C-31-M-17.step"
+		(model "${KIPRJMOD}/USB4125-GF-A_REVA2.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1667,7 +1667,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -90 -0 -0)
 			)
 		)
 	)
@@ -2139,6 +2139,17 @@
 			(uuid "70fa1f48-85b6-4167-8229-b8fe3798c880")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/STX-3000_rD3.IGS"
+			(offset
+				(xyz -3.6 -2.1 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 -0 -0)
+			)
+		)
 	)
 	(footprint "TestPoint:TestPoint_Pad_D1.5mm"
 		(layer "F.Cu")
