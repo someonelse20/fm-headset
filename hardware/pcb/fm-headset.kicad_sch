@@ -7674,7 +7674,7 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 162.56) (xy 102.87 162.56)
+			(xy 93.98 162.56) (xy 96.52 162.56)
 		)
 		(stroke
 			(width 0)
@@ -7744,6 +7744,16 @@
 	)
 	(wire
 		(pts
+			(xy 77.47 162.56) (xy 81.28 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0bab7655-cc33-450c-a037-bbad9d0279c6")
+	)
+	(wire
+		(pts
 			(xy 218.44 82.55) (xy 229.87 82.55)
 		)
 		(stroke
@@ -7774,16 +7784,6 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 162.56) (xy 87.63 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0dad769f-7d83-462c-b044-8a2bf707920a")
-	)
-	(wire
-		(pts
 			(xy 233.68 38.1) (xy 234.95 38.1)
 		)
 		(stroke
@@ -7801,16 +7801,6 @@
 			(type default)
 		)
 		(uuid "0e954d5d-6784-4c3b-8c7c-72caff1d3cc4")
-	)
-	(wire
-		(pts
-			(xy 113.03 165.1) (xy 118.11 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0f38fc80-edd7-43dc-992f-3c46e3756360")
 	)
 	(wire
 		(pts
@@ -7851,6 +7841,16 @@
 			(type default)
 		)
 		(uuid "16daf1b0-f8f2-492f-8493-7eca30fe2865")
+	)
+	(wire
+		(pts
+			(xy 66.04 165.1) (xy 69.85 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "171df95a-666b-4256-b759-bc8bb2cff378")
 	)
 	(wire
 		(pts
@@ -7974,6 +7974,16 @@
 	)
 	(wire
 		(pts
+			(xy 66.04 157.48) (xy 69.85 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20bb817c-09f2-4307-906b-e5da6870b887")
+	)
+	(wire
+		(pts
 			(xy 88.9 106.68) (xy 88.9 107.95)
 		)
 		(stroke
@@ -8024,7 +8034,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 179.07) (xy 69.85 179.07)
+			(xy 97.79 179.07) (xy 83.82 179.07)
 		)
 		(stroke
 			(width 0)
@@ -8154,7 +8164,7 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 160.02) (xy 104.14 160.02)
+			(xy 93.98 160.02) (xy 97.79 160.02)
 		)
 		(stroke
 			(width 0)
@@ -8224,7 +8234,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 160.02) (xy 104.14 179.07)
+			(xy 97.79 160.02) (xy 97.79 179.07)
 		)
 		(stroke
 			(width 0)
@@ -8314,16 +8324,6 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 160.02) (xy 87.63 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3ddee0ac-0029-4ba6-82df-c7b65184b56f")
-	)
-	(wire
-		(pts
 			(xy 193.04 127) (xy 193.04 128.27)
 		)
 		(stroke
@@ -8384,7 +8384,7 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 176.53) (xy 71.12 176.53)
+			(xy 96.52 176.53) (xy 83.82 176.53)
 		)
 		(stroke
 			(width 0)
@@ -8614,7 +8614,7 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 170.18) (xy 101.6 170.18)
+			(xy 93.98 170.18) (xy 95.25 170.18)
 		)
 		(stroke
 			(width 0)
@@ -8784,16 +8784,6 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 167.64) (xy 118.11 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "649eff04-502f-4e2b-87eb-d6542ed1ef50")
-	)
-	(wire
-		(pts
 			(xy 85.09 49.53) (xy 85.09 50.8)
 		)
 		(stroke
@@ -8844,7 +8834,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 157.48) (xy 100.33 157.48)
+			(xy 93.98 157.48) (xy 104.14 157.48)
 		)
 		(stroke
 			(width 0)
@@ -8924,6 +8914,16 @@
 	)
 	(wire
 		(pts
+			(xy 66.04 162.56) (xy 69.85 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6da38b8a-ecd8-4f2b-a01f-bdf888134418")
+	)
+	(wire
+		(pts
 			(xy 53.34 24.13) (xy 53.34 25.4)
 		)
 		(stroke
@@ -8964,6 +8964,26 @@
 	)
 	(wire
 		(pts
+			(xy 77.47 165.1) (xy 81.28 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f670443-feda-4c84-88bc-14dfc3b172c7")
+	)
+	(wire
+		(pts
+			(xy 66.04 167.64) (xy 69.85 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ff44218-24b1-4827-b9d8-af2ca6481e80")
+	)
+	(wire
+		(pts
 			(xy 261.62 66.04) (xy 261.62 64.77)
 		)
 		(stroke
@@ -8981,6 +9001,16 @@
 			(type default)
 		)
 		(uuid "705c373f-1bc1-4050-ad67-d046b83e940c")
+	)
+	(wire
+		(pts
+			(xy 76.2 173.99) (xy 72.39 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "722a6ff1-976a-41fa-bf74-16c11965e6e9")
 	)
 	(wire
 		(pts
@@ -9031,6 +9061,16 @@
 			(type default)
 		)
 		(uuid "77ffdf8a-ee5b-4aae-a0b6-d668dbbc6f15")
+	)
+	(wire
+		(pts
+			(xy 66.04 160.02) (xy 69.85 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "788eaad2-f83f-4163-ab22-d672401a8d01")
 	)
 	(wire
 		(pts
@@ -9201,6 +9241,16 @@
 			(type default)
 		)
 		(uuid "862e8fbd-94b6-48ac-9dbd-c4342c907a9e")
+	)
+	(wire
+		(pts
+			(xy 76.2 176.53) (xy 71.12 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8659da8c-fede-4d51-bc59-4db0f54ac23d")
 	)
 	(wire
 		(pts
@@ -9424,7 +9474,7 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 175.26) (xy 72.39 170.18)
+			(xy 72.39 173.99) (xy 72.39 170.18)
 		)
 		(stroke
 			(width 0)
@@ -9474,6 +9524,16 @@
 	)
 	(wire
 		(pts
+			(xy 76.2 179.07) (xy 69.85 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3a56abc-6eee-47e5-9099-170c7dd7ecbd")
+	)
+	(wire
+		(pts
 			(xy 204.47 154.94) (xy 204.47 156.21)
 		)
 		(stroke
@@ -9481,6 +9541,16 @@
 			(type default)
 		)
 		(uuid "a3b83ef7-fc3c-48ec-b8a7-9344505ec55e")
+	)
+	(wire
+		(pts
+			(xy 77.47 167.64) (xy 81.28 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3e82158-7067-4872-96a0-54607820f8ab")
 	)
 	(wire
 		(pts
@@ -9534,6 +9604,16 @@
 	)
 	(wire
 		(pts
+			(xy 77.47 157.48) (xy 81.28 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "afa07341-e905-419f-8fd8-4afe44dff244")
+	)
+	(wire
+		(pts
 			(xy 30.48 102.87) (xy 48.26 102.87)
 		)
 		(stroke
@@ -9574,16 +9654,6 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 157.48) (xy 87.63 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b3775111-98f9-4686-a08d-e58caa72e348")
-	)
-	(wire
-		(pts
 			(xy 73.66 105.41) (xy 85.09 105.41)
 		)
 		(stroke
@@ -9604,7 +9674,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 165.1) (xy 100.33 165.1)
+			(xy 93.98 165.1) (xy 104.14 165.1)
 		)
 		(stroke
 			(width 0)
@@ -9704,7 +9774,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 170.18) (xy 78.74 170.18)
+			(xy 76.2 170.18) (xy 81.28 170.18)
 		)
 		(stroke
 			(width 0)
@@ -9844,7 +9914,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 175.26) (xy 72.39 175.26)
+			(xy 95.25 173.99) (xy 83.82 173.99)
 		)
 		(stroke
 			(width 0)
@@ -9944,16 +10014,6 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 170.18) (xy 87.63 170.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ca6d053e-5279-4b39-9fd1-88be9c9cc927")
-	)
-	(wire
-		(pts
 			(xy 149.86 85.09) (xy 149.86 83.82)
 		)
 		(stroke
@@ -9994,7 +10054,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 170.18) (xy 101.6 175.26)
+			(xy 95.25 170.18) (xy 95.25 173.99)
 		)
 		(stroke
 			(width 0)
@@ -10031,6 +10091,16 @@
 			(type default)
 		)
 		(uuid "d0f520cf-9405-4f5c-96a5-4e1fe6920f4f")
+	)
+	(wire
+		(pts
+			(xy 77.47 160.02) (xy 81.28 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d18bb197-0073-4a2c-a53b-a8d4f3fce2d2")
 	)
 	(wire
 		(pts
@@ -10104,7 +10174,7 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 167.64) (xy 105.41 167.64)
+			(xy 93.98 167.64) (xy 104.14 167.64)
 		)
 		(stroke
 			(width 0)
@@ -10164,7 +10234,7 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 162.56) (xy 102.87 176.53)
+			(xy 96.52 162.56) (xy 96.52 176.53)
 		)
 		(stroke
 			(width 0)
@@ -10221,16 +10291,6 @@
 			(type default)
 		)
 		(uuid "e2eb3604-1040-4bcb-9715-edd9ebc8cac9")
-	)
-	(wire
-		(pts
-			(xy 113.03 157.48) (xy 118.11 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e41cea13-f752-422e-80cf-04b1dbb34907")
 	)
 	(wire
 		(pts
@@ -10354,16 +10414,6 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 167.64) (xy 87.63 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f04edd57-b7a9-4903-bdad-24a6fdb90b71")
-	)
-	(wire
-		(pts
 			(xy 97.79 107.95) (xy 97.79 106.68)
 		)
 		(stroke
@@ -10391,16 +10441,6 @@
 			(type default)
 		)
 		(uuid "f2d5ed12-ff66-4553-9073-350bbcf7072b")
-	)
-	(wire
-		(pts
-			(xy 66.04 165.1) (xy 87.63 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f354310c-a69a-45f4-8160-063f6443b9cd")
 	)
 	(wire
 		(pts
@@ -10623,7 +10663,7 @@
 		(uuid "1169227d-1e61-4763-a3c0-ab238480deef")
 	)
 	(label "DIG4"
-		(at 73.66 170.18 0)
+		(at 76.2 170.18 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10633,7 +10673,7 @@
 		(uuid "11ccd79f-6a67-4c09-affc-e4ca8c9783ea")
 	)
 	(label "DIG1"
-		(at 118.11 157.48 180)
+		(at 104.14 157.48 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10763,7 +10803,7 @@
 		(uuid "5fd07851-889d-42f6-b7b1-717cd66a32f5")
 	)
 	(label "DIG2"
-		(at 118.11 165.1 180)
+		(at 104.14 165.1 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10923,7 +10963,7 @@
 		(uuid "f577c043-3d9e-4523-b47f-b2d4d535845f")
 	)
 	(label "DIG3"
-		(at 118.11 167.64 180)
+		(at 104.14 167.64 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11348,6 +11388,85 @@
 			(project "fm-headset"
 				(path "/0909ce0f-3a32-4155-b1ca-2491b17b9479"
 					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 73.66 160.02 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "06c63ae4-f018-4442-80ca-78656844cd76")
+		(property "Reference" "R10"
+			(at 68.834 159.004 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470"
+			(at 78.486 159.004 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 73.66 161.798 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 73.66 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e5231de9-1ed2-40b9-96d7-c0852b308b9f")
+		)
+		(pin "2"
+			(uuid "95ee92f5-c637-4533-9198-a7fa231c065e")
+		)
+		(instances
+			(project "fm-headset"
+				(path "/0909ce0f-3a32-4155-b1ca-2491b17b9479"
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -11817,6 +11936,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 80.01 176.53 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1222f5eb-0099-4314-804d-634967af21af")
+		(property "Reference" "R24"
+			(at 75.184 175.514 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470"
+			(at 84.836 175.514 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 80.01 178.308 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 80.01 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 80.01 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a3a1e935-1332-4b41-b28f-aa23e7b01ca3")
+		)
+		(pin "2"
+			(uuid "ba5aed6a-771e-4fda-9709-8d5a5d4e48ab")
+		)
+		(instances
+			(project "fm-headset"
+				(path "/0909ce0f-3a32-4155-b1ca-2491b17b9479"
+					(reference "R24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 97.79 41.91 0)
 		(unit 1)
@@ -11969,6 +12167,85 @@
 			(project "fm-headset"
 				(path "/0909ce0f-3a32-4155-b1ca-2491b17b9479"
 					(reference "C19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 73.66 157.48 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1c6b00b7-e1d8-49da-a415-dfd8d4350c55")
+		(property "Reference" "R9"
+			(at 68.072 156.464 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470"
+			(at 78.486 156.464 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 73.66 159.258 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 73.66 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fba310f4-549f-41e4-b370-a0af40da8ecb")
+		)
+		(pin "2"
+			(uuid "daa53d88-01e0-48d4-b1ba-39ba5842217f")
+		)
+		(instances
+			(project "fm-headset"
+				(path "/0909ce0f-3a32-4155-b1ca-2491b17b9479"
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -12970,6 +13247,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 80.01 173.99 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "28c8b5cc-2199-4528-ab3a-3b2fee51623a")
+		(property "Reference" "R14"
+			(at 75.184 172.974 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470"
+			(at 84.836 172.974 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 80.01 175.768 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 80.01 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 80.01 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dbd52756-9bb2-4387-939a-f46421bf8435")
+		)
+		(pin "2"
+			(uuid "327357d8-15f9-4a16-aca4-6d79a39f1249")
+		)
+		(instances
+			(project "fm-headset"
+				(path "/0909ce0f-3a32-4155-b1ca-2491b17b9479"
+					(reference "R14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 228.6 157.48 0)
 		(unit 1)
@@ -13436,87 +13792,6 @@
 			(project "fm-headset"
 				(path "/0909ce0f-3a32-4155-b1ca-2491b17b9479"
 					(reference "C21")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 109.22 167.64 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "35f98011-6672-4a5b-8b2c-c549d4b3df0c")
-		(property "Reference" "R12"
-			(at 107.442 171.45 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "150"
-			(at 107.442 169.672 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 109.22 165.862 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 109.22 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 109.22 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "297b78d8-f5aa-4c9b-9f7f-5cd46c7fdaa6")
-		)
-		(pin "1"
-			(uuid "e707291a-9a43-4399-a5c0-a3a675f410cc")
-		)
-		(instances
-			(project "fm-headset"
-				(path "/0909ce0f-3a32-4155-b1ca-2491b17b9479"
-					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -15028,6 +15303,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 73.66 165.1 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "53478e4c-3bb7-42cd-9fef-116c0fc95d0a")
+		(property "Reference" "R12"
+			(at 68.834 164.084 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470"
+			(at 78.486 164.084 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 73.66 166.878 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 73.66 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "da7bfe71-d9f3-4bff-89e7-8de54b40683c")
+		)
+		(pin "2"
+			(uuid "40d009c4-2c0f-4554-b6e9-70b0bafe6191")
+		)
+		(instances
+			(project "fm-headset"
+				(path "/0909ce0f-3a32-4155-b1ca-2491b17b9479"
+					(reference "R12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 55.88 41.91 0)
 		(unit 1)
@@ -16090,87 +16444,6 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 109.22 165.1 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "792f447f-8395-4f48-a29c-d993bed676e6")
-		(property "Reference" "R14"
-			(at 107.696 161.29 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "150"
-			(at 107.696 163.068 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 109.22 163.322 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 109.22 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 109.22 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "4848cdb0-1f45-49b2-8f6c-d719a09aeb72")
-		)
-		(pin "1"
-			(uuid "46a42eba-bb75-4543-b169-6dabca7e14c5")
-		)
-		(instances
-			(project "fm-headset"
-				(path "/0909ce0f-3a32-4155-b1ca-2491b17b9479"
-					(reference "R14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
 		(at 209.55 151.13 0)
 		(unit 1)
 		(body_style 1)
@@ -16333,7 +16606,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_02x06_Counter_Clockwise")
-		(at 92.71 162.56 0)
+		(at 86.36 162.56 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16343,7 +16616,7 @@
 		(dnp no)
 		(uuid "7bbdc01d-16b0-49d1-9b55-3c3b6f982382")
 		(property "Reference" "J4"
-			(at 93.98 148.082 0)
+			(at 87.63 148.082 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16353,7 +16626,7 @@
 			)
 		)
 		(property "Value" "Conn_02x06_Counter_Clockwise"
-			(at 93.98 150.622 0)
+			(at 87.63 150.622 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16363,7 +16636,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_2x06_P2.00mm_Vertical"
-			(at 92.71 162.56 0)
+			(at 86.36 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16374,7 +16647,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 92.71 162.56 0)
+			(at 86.36 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16385,7 +16658,7 @@
 			)
 		)
 		(property "Description" "Generic connector, double row, 02x06, counter clockwise pin numbering scheme (similar to DIP package numbering), script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 92.71 162.56 0)
+			(at 86.36 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18569,6 +18842,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 80.01 179.07 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a737f40c-49fa-49ae-b837-0810eca3a06d")
+		(property "Reference" "R25"
+			(at 75.184 178.054 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470"
+			(at 84.836 178.054 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 80.01 180.848 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 80.01 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 80.01 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7e69421a-5b64-4f36-8826-1a7ed9c69565")
+		)
+		(pin "2"
+			(uuid "37ebb8ab-7a86-497e-a8c7-9b45fd508f01")
+		)
+		(instances
+			(project "fm-headset"
+				(path "/0909ce0f-3a32-4155-b1ca-2491b17b9479"
+					(reference "R25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 62.23 87.63 0)
 		(unit 1)
@@ -19327,6 +19679,85 @@
 			(project "fm-headset"
 				(path "/0909ce0f-3a32-4155-b1ca-2491b17b9479"
 					(reference "#PWR057")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 73.66 162.56 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "afb17118-4547-4044-8576-4716deeb61cb")
+		(property "Reference" "R11"
+			(at 68.834 161.544 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470"
+			(at 78.486 161.544 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 73.66 164.338 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 73.66 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d524b382-5b70-4ebf-98e3-8f91dfd51f82")
+		)
+		(pin "2"
+			(uuid "76b888fa-867c-443a-80ec-ae7aa097b556")
+		)
+		(instances
+			(project "fm-headset"
+				(path "/0909ce0f-3a32-4155-b1ca-2491b17b9479"
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -20306,6 +20737,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 73.66 167.64 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c4aa9f2a-6816-41b5-8214-ed1e009b92c9")
+		(property "Reference" "R13"
+			(at 68.834 166.624 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470"
+			(at 78.486 166.624 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 73.66 169.418 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 73.66 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c7cfcc53-705b-4962-9b47-09098626fdec")
+		)
+		(pin "2"
+			(uuid "5d3e1ba5-dd5e-4d9a-8896-281a42c6a9ca")
+		)
+		(instances
+			(project "fm-headset"
+				(path "/0909ce0f-3a32-4155-b1ca-2491b17b9479"
+					(reference "R13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 22.86 52.07 0)
 		(unit 1)
@@ -20455,88 +20965,6 @@
 			(project "fm-headset"
 				(path "/0909ce0f-3a32-4155-b1ca-2491b17b9479"
 					(reference "#PWR068")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 109.22 157.48 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d3972111-795b-45e7-9013-b050dbf117ff")
-		(property "Reference" "R13"
-			(at 107.442 153.67 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "150"
-			(at 107.442 155.448 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 109.22 159.258 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 109.22 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 109.22 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "9d1c61b2-06ed-42c9-bf62-5fd55b64c394")
-		)
-		(pin "1"
-			(uuid "b2c5623e-0761-4a97-9b26-6cfef779ba43")
-		)
-		(instances
-			(project "fm-headset"
-				(path "/0909ce0f-3a32-4155-b1ca-2491b17b9479"
-					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -22161,85 +22589,6 @@
 			(project "fm-headset"
 				(path "/0909ce0f-3a32-4155-b1ca-2491b17b9479"
 					(reference "#PWR036")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 82.55 170.18 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f30387af-ecac-4122-a0b0-00acc3ab473c")
-		(property "Reference" "R11"
-			(at 82.55 173.99 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "150"
-			(at 82.55 172.212 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 82.55 168.402 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 82.55 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 82.55 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8b1bae0d-c385-418b-a813-48f868a09a40")
-		)
-		(pin "2"
-			(uuid "010ee605-ceb7-41c1-9ef4-89935f7ff7b2")
-		)
-		(instances
-			(project "fm-headset"
-				(path "/0909ce0f-3a32-4155-b1ca-2491b17b9479"
-					(reference "R11")
 					(unit 1)
 				)
 			)
