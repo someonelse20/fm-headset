@@ -7387,6 +7387,12 @@
 		(uuid "2f807834-51b9-4f07-b50f-e73f62865798")
 	)
 	(junction
+		(at 261.62 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3074e269-55cb-402a-bb1a-873f8957ad4c")
+	)
+	(junction
 		(at 181.61 26.67)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7427,12 +7433,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "51f6446e-c749-4a3b-b998-0f80f175967c")
-	)
-	(junction
-		(at 261.62 97.79)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "59c661db-a427-4d0b-a378-f90167ec4540")
 	)
 	(junction
 		(at 223.52 33.02)
@@ -8374,6 +8374,16 @@
 	)
 	(wire
 		(pts
+			(xy 260.35 92.71) (xy 261.62 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "460bcc26-1529-4b7f-b786-e08afc93d06d")
+	)
+	(wire
+		(pts
 			(xy 273.05 67.31) (xy 276.86 67.31)
 		)
 		(stroke
@@ -9284,6 +9294,16 @@
 	)
 	(wire
 		(pts
+			(xy 261.62 92.71) (xy 261.62 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89b50cd4-5302-46b3-aeda-2b6c6d10dd38")
+	)
+	(wire
+		(pts
 			(xy 74.93 31.75) (xy 72.39 31.75)
 		)
 		(stroke
@@ -9581,16 +9601,6 @@
 			(type default)
 		)
 		(uuid "a6f7d3b2-b0b6-423b-97bf-083b4ad19c29")
-	)
-	(wire
-		(pts
-			(xy 261.62 97.79) (xy 269.24 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aa3bbc2d-1fa8-4a89-8ae7-a50548518b52")
 	)
 	(wire
 		(pts
@@ -10524,16 +10534,6 @@
 	)
 	(wire
 		(pts
-			(xy 260.35 92.71) (xy 269.24 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fa156bad-cd39-4e9c-820c-882007a67673")
-	)
-	(wire
-		(pts
 			(xy 60.96 90.17) (xy 60.96 88.9)
 		)
 		(stroke
@@ -10752,16 +10752,6 @@
 		)
 		(uuid "4056d865-8553-415e-84c2-e30962bac239")
 	)
-	(label "AM_IN"
-		(at 269.24 92.71 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "4223edce-8c8f-4ff4-a18d-19349a7da8b8")
-	)
 	(label "SDA"
 		(at 218.44 82.55 0)
 		(effects
@@ -10911,16 +10901,6 @@
 			(justify right bottom)
 		)
 		(uuid "db68b35b-f5f2-4e05-bdb4-b369658ff10d")
-	)
-	(label "RF_GND"
-		(at 269.24 97.79 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "e08416fe-8c29-45be-83d9-f6bea41c26a6")
 	)
 	(label "DIG2"
 		(at 85.09 113.03 180)
