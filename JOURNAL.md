@@ -194,3 +194,15 @@ While working on the pcb I remembered that I forgot to add wiring holes to the m
 
 **Total time spent: 0.5h**
 
+# December 29: Added battery protection circuit
+
+I though I was pretty much done with the schematic but I had the idea of giving it to an ai to review it. So I exported a pdf and gave it to claude. It was pretty good and it pointed out some errors I missed. Most importantly, the I2C nets were misslabled and they didn't have pullups, RF_GND didn't connect to ground, and I didn't have a battery protection circuit. Most of them were quick fixes but I went looking for a battery protection IC and found the BQ297000DSER. I wired that up with a dual mosfet I found that techically has too much resistance causing the overcurrent protection to trip at a lower current, but the whole circuit draws so little power it should be fine. I also added a p mosfet for reverse polarity protection. I added a crystal oscillator to the radio IC because I wasn't sure it needed it. For the display, I moved the resistors from the high side to the low side to ensure that each LED had its own limiting resistor. I also changed the value from 150 to 470 ohms.
+
+![Updated Schematic](images/full-schematic-2.png)
+
+Here is the updated PCB layout as well. I adjusted the position of the power circuits to fit a little better and add the battery protection stuff. I also added the resistors around the I/O expander.
+
+![Updated PCB layout](images/pcb-layout-3.png)
+
+**Total time spent: 2h**
+
