@@ -88,7 +88,7 @@ I still haven't found a pair of headphones to use and I got tired of waiting and
 
 I then added footprints for everything. Kicad doesn't have a footprint for the 3.5mm audio jack so I downloaded one from digikey. I went back and fourth on weather I should mount the volume potentiometer directly on the board or externally on wires. Since the audio would be running through the potentiometer, the shorter the connection the better. But if I mounted the potentiometer on the board they would be in an awkward position to change the volume. I decided to keep my original design and mount the potentiometer externally with a few short wires. I put all the footprints into the PCB editor and started designing the layout. I decided to just go for it and I did the whole layout at a time. I put the FM receiver and the amplifier at the top of the board and the power and MCU at the bottom. I think I'll try to have separate ground planes to help get a clean ground. I noticed that once I did the layout, the headers for the left speaker was on the right of the PCB and the one for the right was on the left. I left a note in the schematic and I will probably switch this around to avoid confusion. I also made sure to place the charging LED close to the USB port so that it could be seen when the housing is on. I also noticed that the USB port is different because I used the power only port in the schematic. If I can't find a part with this footprint, I'll switch it over. I think I'll also remove the MCU's oscillator because it's not needed.
 
-![Initial PCB layout](images/pcb-layout-1.png)
+![Initial PCB layout](images/PCB-layout-1.png)
 
 **Total time spent: 3h**
 
@@ -140,21 +140,21 @@ I flipped the hinge around in the model but I stopped there for now as I want to
 
 # December 27: Redesigned PCB layout
 
-I went back and redesigned the pcb layout to fit the shell I modeled. To make sure it fit I started by sketching out a circle that would fit in the shell. Then I made an octogon inside the circle so I would have straight edges to place pin headers on. I then placed the external connections, rotating some 45 degrees as needed. I then moved the sections from the old layout to the new. I actually have a little more room with the new layout so I tried my best to create more space between the analog audio and digital circuits. I also changed the footprint of the AM antenna headers from 2mm to 1mm so it could fit better. I also moved the crystal for the mcu so it could fit better as well.
+I went back and redesigned the PCB layout to fit the shell I modeled. To make sure it fit I started by sketching out a circle that would fit in the shell. Then I made an octogon inside the circle so I would have straight edges to place pin headers on. I then placed the external connections, rotating some 45 degrees as needed. I then moved the sections from the old layout to the new. I actually have a little more room with the new layout so I tried my best to create more space between the analog audio and digital circuits. I also changed the footprint of the AM antenna headers from 2mm to 1mm so it could fit better. I also moved the crystal for the mcu so it could fit better as well.
 
-![New PCB layout](images/pcb-layout-2.png)
+![New PCB layout](images/PCB-layout-2.png)
 
 **Total time spent: 1h**
 
 # December 27: Got PCB to mount with shell
 
-I exported the new pcb layout and put it into the cad file but I quickly found out it wouldn't fit.
+I exported the new PCB layout and put it into the cad file but I quickly found out it wouldn't fit.
 
 ![Shell interference](images/shell-model-2.png)
 
 So I went into kicad and clipped the offending edges and got it to fit.
 
-![Clipped layout](images/pcb-3d-1.png)
+![Clipped layout](images/PCB-3d-1.png)
 
 ![PCB fitting into shell](images/shell-model-3.png)
 
@@ -188,7 +188,7 @@ I also reorganized the schematic so it would all fit on the page.
 
 # December 27: Added wiring holes to model
 
-While working on the pcb I remembered that I forgot to add wiring holes to the model. This didn't take me long as it's just two holes.
+While working on the PCB I remembered that I forgot to add wiring holes to the model. This didn't take me long as it's just two holes.
 
 ![Wiring holes](images/shell-model-4.png)
 
@@ -202,7 +202,15 @@ I though I was pretty much done with the schematic but I had the idea of giving 
 
 Here is the updated PCB layout as well. I adjusted the position of the power circuits to fit a little better and add the battery protection stuff. I also added the resistors around the I/O expander.
 
-![Updated PCB layout](images/pcb-layout-3.png)
+![Updated PCB layout](images/PCB-layout-3.png)
+
+**Total time spent: 2h**
+
+# December 30: Routed PCB 
+
+Since the layout was ready, I started routing the PCB. I started with the power routing. I used nice wide traces for the battery and 3.3v lines. Next, I routed the digital traces for the MCU and the I/O expander. The traces from the MCU and the display all had to go through the bottom layer but I kept them together. Below the MCU was pretty crouded but I managed to fit it all with two layers. Then I routed the audio traces. I tried to keep good separation for the audio circuits and I used a slightly larger trace width of 0.3mm. Once I was done routing I added a ground fill on each layer and added lots of ground vias, especially around the radio and audio components. I ran the DRC and fixed what I missed. Since it worked well for the schematic. I gave the file to claude. It pointed out a few things I forgot to connect and it recommended that I add decoupling capacitors for the I/O expander and add two 0 ohm to set the regulator power mode. For the I/O expander, the datasheet doesn't say it needs decoupling capacitor but it couldn't hurt so I added them in. For the regulator, I added that in as well to see which setting works better.
+
+![Routed PCB](images/full-pcb-1.png)
 
 **Total time spent: 2h**
 
