@@ -2,11 +2,11 @@
 title: "FM Headset"
 github: "https://github.com/someonelse20/fm-headset"
 description: "A pair of headphones with a built in FM/AM radio and a rechargeable battery."
-created_at: "2027-12-5"
+created_at: "2026-12-5"
 total_time: "5h"
 ---
 
-# December 5: Drafted schematic
+# December 5, 2026: Drafted schematic
 
 This first journal will be a lot more dense than most because I did a lot of work at once last night. I'll try to keep it as detailed as possible.
 
@@ -64,7 +64,7 @@ Strictly speaking, I probably don't need an amplifier and can just connect to th
 
 **Total time spent: 5h**
 
-# December 5: Added AM antenna
+# December 5, 2026: Added AM antenna
 
 There is only a few more parts to add an AM antenna so I did. I added the series capacitor and parallel inductor according to the application note. I couldn't find the ferrite lop AM antenna the documentation called for though. I did find some guides to make one myself but I would need to tune it which I don't have the tools for. For now I will keep the parts on the schematic and will probably just leave the AM antenna unconnected until I can find or make one.
 
@@ -72,7 +72,7 @@ There is only a few more parts to add an AM antenna so I did. I added the series
 
 **Total time spent: 1h**
 
-# December 9: Wrote FM chip driver
+# December 9, 2026: Wrote FM chip driver
 
 I couldn't find an extra headset I could use so I had the idea to take a pair of headphones that don't have speakers or anything and add them in myself. I haven't found or bought one yet so in the meantime I wrote the driver for the FM receiver. I couldn't find someone else's driver that I could use easily so I decided to write my own. The datasheet pointed to an application note for how to program it. I have written drivers before so it wasn't all new to me. To simplify things I didn't include functions to change the settings as all I need is basic FM receiving. I also made it so the actual hardware functions are defined externally so it could be used for other platforms other than STM32.
 
@@ -80,7 +80,7 @@ I couldn't find an extra headset I could use so I had the idea to take a pair of
 
 **Total time spent: 2h**
 
-# December 12: Designed PCB layout
+# December 12, 2026: Designed PCB layout
 
 I still haven't found a pair of headphones to use and I got tired of waiting and just started designing the PCB anyway making it as small as I could. I started by finishing up the schematic by adding buttons to change the frequency. I decided to not include pull down resistors as the STM32 can do that without external components.
 
@@ -92,7 +92,7 @@ I then added footprints for everything. Kicad doesn't have a footprint for the 3
 
 **Total time spent: 3h**
 
-# December 21: Started CAD
+# December 21, 2026: Started CAD
 
 While I was at wallmart I picked up a pair of cheap headphones.
 
@@ -114,7 +114,7 @@ Next I designed the mating part between the cup and the upper frame. This I did 
 
 **Total time spent: 4h**
 
-# December 27: Designed shell
+# December 27, 2026: Designed shell
 
 Once I got a hinge design that worked, I started to design the shell to house the electronics. I already modeled the shell that the headphones came with so I used that as a base. I made it more of an egg shape rather than a circle so it can fit an 18650 battery to power it. I added standoffs so the speakers can be screwed to it. I printed it and it fit the speakers but I didn't like the gap it had that the speaker didn't cover.
 
@@ -138,7 +138,7 @@ I flipped the hinge around in the model but I stopped there for now as I want to
 
 **Total time spent: 3h**
 
-# December 27: Redesigned PCB layout
+# December 27, 2026: Redesigned PCB layout
 
 I went back and redesigned the PCB layout to fit the shell I modeled. To make sure it fit I started by sketching out a circle that would fit in the shell. Then I made an octogon inside the circle so I would have straight edges to place pin headers on. I then placed the external connections, rotating some 45 degrees as needed. I then moved the sections from the old layout to the new. I actually have a little more room with the new layout so I tried my best to create more space between the analog audio and digital circuits. I also changed the footprint of the AM antenna headers from 2mm to 1mm so it could fit better. I also moved the crystal for the mcu so it could fit better as well.
 
@@ -146,7 +146,7 @@ I went back and redesigned the PCB layout to fit the shell I modeled. To make su
 
 **Total time spent: 1h**
 
-# December 27: Got PCB to mount with shell
+# December 27, 2026: Got PCB to mount with shell
 
 I exported the new PCB layout and put it into the cad file but I quickly found out it wouldn't fit.
 
@@ -170,7 +170,7 @@ For the controls I decided to use two large-ish buttons I have laying around and
 
 **Total time spent: 1h**
 
-# December 27: Added 7 segment circuit
+# December 27, 2026: Added 7 segment circuit
 
 When I went to add the circuit to drive the 7 segment display I imedietly ran into the problem of how to drive it. The MCU was pretty much out of GPIOs so I couldn't drive it from that. I remembered that along with the display I must of had a chip to drive it, which I found and was a SN74HC59N. I looked up the datasheet and was very confused on what exactly it was and how to drive it. It also was in a large package that would have taken up a lot of space. I then looked into an I/O expander IC. In the middle of this I still wasn't sure how I would actually drive it until I learned that it was multiplexed and I would need to flash each digit in a sequence. I also considered using a larger expander IC or even a separate MCU. I eventually settled on using a single I/O expander and using what GPIOs I had left. I also removed the digital volume controls and crystal oscillator to free up some more GPIOs and wired up the radio module's reset pin to the mcu. I then added the power switch into the schematic.
 
@@ -186,7 +186,7 @@ I also reorganized the schematic so it would all fit on the page.
 
 **Total time spent: 3h**
 
-# December 27: Added wiring holes to model
+# December 27, 2026: Added wiring holes to model
 
 While working on the PCB I remembered that I forgot to add wiring holes to the model. This didn't take me long as it's just two holes.
 
@@ -194,7 +194,7 @@ While working on the PCB I remembered that I forgot to add wiring holes to the m
 
 **Total time spent: 0.5h**
 
-# December 29: Added battery protection circuit
+# December 29, 2026: Added battery protection circuit
 
 I though I was pretty much done with the schematic but I had the idea of giving it to an ai to review it. So I exported a pdf and gave it to claude. It was pretty good and it pointed out some errors I missed. Most importantly, the I2C nets were misslabled and they didn't have pullups, RF_GND didn't connect to ground, and I didn't have a battery protection circuit. Most of them were quick fixes but I went looking for a battery protection IC and found the BQ297000DSER. I wired that up with a dual mosfet I found that techically has too much resistance causing the overcurrent protection to trip at a lower current, but the whole circuit draws so little power it should be fine. I also added a p mosfet for reverse polarity protection. I added a crystal oscillator to the radio IC because I wasn't sure it needed it. For the display, I moved the resistors from the high side to the low side to ensure that each LED had its own limiting resistor. I also changed the value from 150 to 470 ohms.
 
@@ -206,7 +206,7 @@ Here is the updated PCB layout as well. I adjusted the position of the power cir
 
 **Total time spent: 2h**
 
-# December 30: Routed PCB 
+# December 30, 2026: Routed PCB 
 
 Since the layout was ready, I started routing the PCB. I started with the power routing. I used nice wide traces for the battery and 3.3v lines. Next, I routed the digital traces for the MCU and the I/O expander. The traces from the MCU and the display all had to go through the bottom layer but I kept them together. Below the MCU was pretty crouded but I managed to fit it all with two layers. Then I routed the audio traces. I tried to keep good separation for the audio circuits and I used a slightly larger trace width of 0.3mm. Once I was done routing I added a ground fill on each layer and added lots of ground vias, especially around the radio and audio components. I ran the DRC and fixed what I missed. Since it worked well for the schematic. I gave the file to claude. It pointed out a few things I forgot to connect and it recommended that I add decoupling capacitors for the I/O expander and add two 0 ohm to set the regulator power mode. For the I/O expander, the datasheet doesn't say it needs decoupling capacitor but it couldn't hurt so I added them in. For the regulator, I added that in as well to see which setting works better.
 
